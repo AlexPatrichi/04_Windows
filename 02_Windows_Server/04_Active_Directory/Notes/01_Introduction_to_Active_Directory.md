@@ -104,8 +104,8 @@ To configure a Domain Controller:
 1. Install Windows Server.
 2. Install the Active Directory Domain Services (AD DS) role.
 3. Promote the server to a Domain Controller.
-- **Promotion** is the process of configuring a Windows Server with AD DS to become a Domain Controller for a new or existing domain.
-4. Create a new domain or join an existing domain.
+
+**Promotion** is the process of configuring a Windows Server with AD DS to become a Domain Controller for a new or existing domain.
 
 ⚡ Installing the AD DS role alone does not make a server a Domain Controller. The server must also be promoted.
 
@@ -193,7 +193,7 @@ Employee accounts are created and managed centrally in Active Directory.
 ## 7. Benefits of Active Directory
 
 - **Centralised Management:** Simplifies network administration.
-- **Improved Security:** Provides consistent security policies and controlled resource access.
+- **Improved Security:** Enables consistent security policies and controlled resource access.
 - **Single Sign-On (SSO):** Authenticate once and access supported, authorised resources without repeatedly entering credentials.
 - **Scalability:** Supports multiple departments and geographical locations.
 - **Integration:** Works with other technologies such as DNS and Distributed File System (DFS).
